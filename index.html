@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For you, my love</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Great+Vibes&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky"></canvas>
+<div id="petals"></div>
+<section id="intro" class="scene active"><button id="start">Click here my love</button></section>
+
+<section id="portrait" class="scene">
+  <div id="art"><div id="breath">
+    <img src="assets/ascii-portrait.png" alt="Black and white ASCII portrait of my love">
+    <div class="lid" id="lidL"></div><div class="lid" id="lidR"></div>
+    <div id="scan"></div><div id="shade"></div>
+  </div></div>
+  <p id="caption" class="line">Every little detail of you, I love.</p>
+</section>
+
+<section id="party" class="scene">
+  <div class="lily left"><img src="assets/lily.svg" alt="Pink lily"></div>
+  <div class="lily right"><img src="assets/lily.svg" alt="Pink lily"></div>
+  <div class="stage" id="s1">
+    <h1><span class="write">Happy Birthday</span><span class="write second">My Love</span></h1>
+    <p class="line" id="deserve">you deserve all the love in this world</p>
+  </div>
+  <div class="stage" id="s2">
+    <svg id="heartline" viewBox="0 0 200 180" aria-hidden="true"><path pathLength="1" d="M100 165 C60 135 12 102 12 58 C12 28 34 12 57 12 C78 12 93 26 100 46 C107 26 122 12 143 12 C166 12 188 28 188 58 C188 102 140 135 100 165Z"/></svg>
+    <p class="line" id="fav">Of every face in this world,<br>yours is my favourite.</p>
+  </div>
+  <div class="stage" id="s3">
+    <h2><span class="write">I Love You</span> <span class="heart">❤️</span></h2>
+    <p class="line" id="always">today, tomorrow, and every birthday after</p>
+  </div>
+</section>
+<div id="black"></div>
+<audio id="music" src="assets/birthday-music.mp3" loop preload="auto"></audio>
+<script src="script.js"></script>
+</body>
+</html>
